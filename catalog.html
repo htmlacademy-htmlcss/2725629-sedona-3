@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гостиницы Седоны</title>
+    <link rel="stylesheet" href="styles/style.css">
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <header class="page-header">
+        <a class="page-header__logo" href="index.html">
+          <img src="images/svg-index/logo.svg" width="140" height="70" alt="Логотип города Седона">
+        </a>
+        <nav class="navigation">
+          <ul class="navigation__list">
+            <li class="navigation__item">
+              <a class="navigation__link" href="index.html">Главная</a>
+            </li>
+            <li class="navigation__item">
+              <a class="navigation__link" href="#">О Седоне</a>
+            </li>
+            <li class="navigation__item">
+              <a class="navigation__link navigation__link--current" aria-current="page">Гостиницы</a>
+            </li>
+          </ul>
+          <div class="navigation__user">
+            <ul class="navigation__user-list">
+              <li class="navigation__user-item">
+                <a class="navigation__user-link navigation__user-link--search" href="#">
+                  <span class="visually-hidden">Поиск</span>
+                </a>
+              </li>
+              <li class="navigation__user-item">
+                <a class="navigation__user-link navigation__user-link--favorites" href="#">
+                  <span class="visually-hidden">Гостиниц в избранном:</span>
+                  <span class="navigation__user-link-count">12</span>
+                </a>
+              </li>
+            </ul>
+            <div class="navigation__user-action">
+              <a class="navigation__user-button button button--primary" href="catalog.html">Хочу сюда!</a>
+            </div>
+          </div>
+        </nav>
+      </header>
+
+      <main class="main-container">
+        <section class="catalog-filter">
+          <h1 class="catalog-filter__title">Гостиницы Седоны</h1>
+          <nav class="catalog-filter__breadcrumbs-nav" aria-label="Хлебные крошки">
+            <ol class="catalog-filter__breadcrumbs">
+              <li class="catalog-filter__breadcrumb-item">
+                <a class="catalog-filter__breadcrumb-link catalog-filter__breadcrumb-link--home" href="index.html">
+                  <span class="visually-hidden">Главная</span>
+                </a>
+              </li>
+              <li class="catalog-filter__breadcrumb-item catalog-filter__breadcrumb-item--current" aria-current="page">Гостиницы</li>
+            </ol>
+          </nav>
+
+          <form class="catalog-filter__form" action="https://echo.htmlacademy.ru/" method="get">
+            <fieldset class="catalog-filter__group catalog-filter__group--features">
+              <legend class="catalog-filter__legend">Инфраструктура:</legend>
+              <ul class="catalog-filter__options">
+                <li class="catalog-filter__option">
+                  <label class="catalog-filter__label">
+                    <input class="catalog-filter__input catalog-filter__input--checkbox" type="checkbox" name="feature" value="pool" checked>
+                    Бассейн
+                  </label>
+                </li>
+                <li class="catalog-filter__option">
+                  <label class="catalog-filter__label">
+                    <input class="catalog-filter__input catalog-filter__input--checkbox" type="checkbox" name="feature" value="parking" checked>
+                    Парковка
+                  </label>
+                </li>
+                <li class="catalog-filter__option">
+                  <label class="catalog-filter__label">
+                    <input class="catalog-filter__input catalog-filter__input--checkbox" type="checkbox" name="feature" value="wifi">
+                    Wi-Fi
+                  </label>
+                </li>
+              </ul>
+            </fieldset>
+
+            <fieldset class="catalog-filter__group catalog-filter__group--type">
+              <legend class="catalog-filter__legend">Тип жилья:</legend>
+              <ul class="catalog-filter__options">
+                <li class="catalog-filter__option">
+                  <label class="catalog-filter__label">
+                    <input class="catalog-filter__input catalog-filter__input--radio" type="radio" name="type" value="hotel" checked>
+                    Гостиница
+                  </label>
+                </li>
+                <li class="catalog-filter__option">
+                  <label class="catalog-filter__label">
+                    <input class="catalog-filter__input catalog-filter__input--radio" type="radio" name="type" value="motel">
+                    Мотель
+                  </label>
+                </li>
+                <li class="catalog-filter__option">
+                  <label class="catalog-filter__label">
+                    <input class="catalog-filter__input catalog-filter__input--radio" type="radio" name="type" value="apartments">
+                    Апартаменты
+                  </label>
+                </li>
+              </ul>
+            </fieldset>
+
+            <fieldset class="catalog-filter__group catalog-filter__group--price">
+              <legend class="catalog-filter__legend">Стоимость, ₽:</legend>
+              <div class="catalog-filter__price">
+                <div class="catalog-filter__price-controls">
+                  <label class="catalog-filter__price-control">
+                    <span class="visually-hidden">Минимальная стоимость</span>
+                    <input class="catalog-filter__input catalog-filter__input--price" type="number" name="price-min" min="0" value="0">
+                    <span class="catalog-filter__price-text">от</span>
+                  </label>
+                  <label class="catalog-filter__price-control">
+                    <span class="visually-hidden">Максимальная стоимость</span>
+                    <input class="catalog-filter__input catalog-filter__input--price" type="number" name="price-max" min="0" value="9000">
+                    <span class="catalog-filter__price-text">до</span>
+                  </label>
+                </div>
+                <div class="catalog-filter__range-slider range-slider">
+                  <div class="range-slider__track">
+                    <div class="range-slider__progress">
+                      <button class="range-slider__control range-slider__control--min" type="button">
+                        <span class="visually-hidden">Изменить минимальную стоимость</span>
+                      </button>
+                      <button class="range-slider__control range-slider__control--max" type="button">
+                        <span class="visually-hidden">Изменить максимальную стоимость</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="catalog-filter__buttons">
+              <button class="catalog-filter__button button button--secondary" type="submit">Применить</button>
+              <button class="catalog-filter__button button button--reset" type="reset">Сбросить</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="catalog-results">
+          <div class="catalog-results__header">
+            <h2 class="catalog-results__title">Найдено гостиниц: 38</h2>
+
+            <div class="catalog-results__controls">
+              <select class="catalog-results__sort" name="sort" aria-label="Сортировка">
+                <option value="price-asc" selected>Сначала дешевые</option>
+                <option value="price-desc">Сначала дорогие</option>
+                <option value="rating-desc">Сначала популярные</option>
+              </select>
+
+              <div class="catalog-results__view view">
+                <a class="view__button view__button--active view__button--tile" href="catalog.html?view=tile">
+                  <span class="visually-hidden">Показать плиткой</span>
+                </a>
+                <a class="view__button view__button--card" href="catalog.html?view=card">
+                  <span class="visually-hidden">Показать карточками</span>
+                </a>
+                <a class="view__button view__button--list" href="catalog.html?view=list">
+                  <span class="visually-hidden">Показать списком</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <ul class="catalog-results__list">
+            <li class="catalog-results__item">
+              <a class="catalog-results__link" href="#">
+                <img class="catalog-results__image" src="images/jpg-catalog/hotel-1.jpg" width="300" height="212" alt="Вид на гостиницу Amara Resort &amp; Spa">
+                <h3 class="catalog-results__name">Amara Resort &amp; Spa</h3>
+              </a>
+              <p class="catalog-results__type">Гостиница</p>
+              <p class="catalog-results__price">От 4000 ₽</p>
+              <a class="catalog-results__details button button--primary" href="#">Подробнее</a>
+              <button class="catalog-results__favorite button button--secondary" type="button">В избранное</button>
+              <p class="catalog-results__stars catalog-results__stars--4">
+                <span class="visually-hidden">4 звезды из 5</span>
+              </p>
+              <p class="catalog-results__rating">Рейтинг: 8,5</p>
+            </li>
+            <li class="catalog-results__item">
+              <a class="catalog-results__link" href="#">
+                <img class="catalog-results__image" src="images/jpg-catalog/hotel-2.jpg" width="300" height="212" alt="Вид на гостиницу Villas at Poco Diablo">
+                <h3 class="catalog-results__name">Villas at Poco Diablo</h3>
+              </a>
+              <p class="catalog-results__type">Гостиница</p>
+              <p class="catalog-results__price">От 5000 ₽</p>
+              <a class="catalog-results__details button button--primary" href="#">Подробнее</a>
+              <button class="catalog-results__favorite button button--favorite" type="button">В избранном</button>
+              <p class="catalog-results__stars catalog-results__stars--4">
+                <span class="visually-hidden">4 звезды из 5</span>
+              </p>
+              <p class="catalog-results__rating">Рейтинг: 9,2</p>
+            </li>
+            <li class="catalog-results__item">
+              <a class="catalog-results__link" href="#">
+                <img class="catalog-results__image" src="images/jpg-catalog/hotel-3.jpg" width="300" height="212" alt="Вид на гостиницу Desert Quail Inn">
+                <h3 class="catalog-results__name">Desert Quail Inn</h3>
+              </a>
+              <p class="catalog-results__type">Гостиница</p>
+              <p class="catalog-results__price">От 2500 ₽</p>
+              <a class="catalog-results__details button button--primary" href="#">Подробнее</a>
+              <button class="catalog-results__favorite button button--secondary" type="button">В избранное</button>
+              <p class="catalog-results__stars catalog-results__stars--3">
+                <span class="visually-hidden">3 звезды из 5</span>
+              </p>
+              <p class="catalog-results__rating">Рейтинг: 6,9</p>
+            </li>
+            <li class="catalog-results__item">
+              <a class="catalog-results__link" href="#">
+                <img class="catalog-results__image" src="images/jpg-catalog/hotel-4.jpg" width="300" height="212" alt="Вид на гостиницу GreenTree Inn">
+                <h3 class="catalog-results__name">GreenTree Inn</h3>
+              </a>
+              <p class="catalog-results__type">Гостиница</p>
+              <p class="catalog-results__price">От 1500 ₽</p>
+              <a class="catalog-results__details button button--primary" href="#">Подробнее</a>
+              <button class="catalog-results__favorite button button--secondary" type="button">В избранное</button>
+              <p class="catalog-results__stars catalog-results__stars--2">
+                <span class="visually-hidden">2 звезды из 5</span>
+              </p>
+              <p class="catalog-results__rating">Рейтинг: 5,0</p>
+            </li>
+          </ul>
+
+          <nav class="catalog-results__pagination pagination" aria-label="Пагинация">
+            <ul class="pagination__list">
+              <li class="pagination__item">
+                <span class="pagination__link pagination__link--current" aria-current="page">1</span>
+              </li>
+              <li class="pagination__item">
+                <a class="pagination__link" href="#">2</a>
+              </li>
+              <li class="pagination__item">
+                <a class="pagination__link" href="#">3</a>
+              </li>
+              <li class="pagination__item">
+                <a class="pagination__link" href="#">4</a>
+              </li>
+              <li class="pagination__item">
+                <span class="pagination__ellipsis">…</span>
+              </li>
+              <li class="pagination__item">
+                <a class="pagination__link" href="#">10</a>
+              </li>
+            </ul>
+          </nav>
+        </section>
+
+        <section class="newsletter">
+          <div class="newsletter__container">
+            <h2 class="newsletter__title">Подпишитесь на рассылку</h2>
+            <p class="newsletter__description">Только полезная информация и никакого спама,<br> честное бойскаутское!</p>
+            <form class="newsletter__form" action="https://echo.htmlacademy.ru/" method="post">
+              <label class="visually-hidden" for="newsletter-email">Ваш e-mail</label>
+              <input class="newsletter__email-input" id="newsletter-email" type="email" name="email" placeholder="Ваш e-mail" required autocomplete="email">
+              <button class="newsletter__button button button--secondary" type="submit">Подписаться</button>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="page-footer">
+        <ul class="page-footer__social social">
+          <li class="social__item">
+            <a class="social__link social__link--vkontakte" href="https://vk.com/htmlacademy">
+              <svg class="social__icon social__icon--vkontakte" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="24" height="14" fill="currentColor" viewBox="0 0 24 14">
+                <path fill-rule="evenodd" d="M23.45.95c.17-.55 0-.95-.8-.95h-2.62c-.67 0-.98.35-1.14.73 0 0-1.34 3.2-3.23 5.27-.61.6-.89.8-1.22.8-.17 0-.42-.2-.42-.74V.95c0-.66-.18-.95-.74-.95H9.15c-.42 0-.67.3-.67.6 0 .61.95.76 1.05 2.5v3.8c0 .84-.16.99-.5.99-.88 0-3.05-3.21-4.33-6.89-.25-.71-.5-1-1.17-1H.9C.15 0 0 .35 0 .73c0 .68.89 4.07 4.14 8.55C6.32 12.34 9.38 14 12.16 14c1.67 0 1.88-.37 1.88-1v-2.32c0-.73.16-.88.69-.88.38 0 1.05.2 2.61 1.67C19.11 13.22 19.4 14 20.41 14h2.62c.75 0 1.13-.37.91-1.1-.24-.72-1.09-1.77-2.21-3.02-.62-.7-1.53-1.47-1.81-1.86-.4-.49-.28-.7 0-1.14 0 0 3.2-4.43 3.53-5.93" clip-rule="evenodd"/>
+              </svg>
+              <span class="visually-hidden">ВКонтакте</span>
+            </a>
+          </li>
+          <li class="social__item">
+            <a class="social__link social__link--telegram" href="https://t.me/htmlacademy">
+              <svg class="social__icon social__icon--telegram" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="18" height="16" fill="currentColor" viewBox="0 0 18 16">
+                <path d="M16.79.1.84 6.25c-1.09.43-1.08 1.04-.2 1.31l4.1 1.28 9.47-5.98c.44-.27.85-.12.52.18L7.05 9.96l-.28 4.22c.41 0 .6-.19.83-.41l1.99-1.93 4.13 3.05c.77.42 1.31.2 1.5-.7l2.72-12.8c.28-1.12-.43-1.62-1.16-1.3"/>
+              </svg>
+              <span class="visually-hidden">Телеграм</span>
+            </a>
+          </li>
+          <li class="social__item">
+            <a class="social__link social__link--youtube" href="https://www.youtube.com/user/htmlacademyru">
+              <svg class="social__icon social__icon--youtube" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="22" height="17" fill="currentColor" viewBox="0 0 22 17">
+                <path d="M18.6 0H3.18C1.31 0 0 1.6 0 3.4v10.1C0 15.4 1.31 17 3.17 17h15.66c1.64 0 3.17-1.6 3.17-3.4V3.4C21.78 1.6 20.47 0 18.6 0M7.67 12.54V4.46L15 8.5z"/>
+              </svg>
+              <span class="visually-hidden">YouTube</span>
+            </a>
+          </li>
+        </ul>
+        <div class="page-footer__contacts">
+          <a class="page-footer__phone" href="tel:+78128121212">+7 (812) 812-12-12</a>
+        </div>
+        <div class="page-footer__copyright">
+          <a class="page-footer__academy" href="https://htmlacademy.ru/intensive/htmlcss">
+            <svg class="page-footer__academy-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="115" height="33" fill="currentColor" viewBox="0 0 115 33">
+              <path d="M0 12.9v2.6h2.5v-2.6zM11.6 4.5c-1.6 0-2.8.7-3.6 1.7h-.1V0h-2v15.5h2v-5.3c0-2.1 1.3-3.6 3.3-3.6 1.8 0 2.9 1.4 2.9 3.2v5.7h2V9.4c.1-3-1.8-4.9-4.5-4.9M26.6 4.8h-4.8V1.1h-2v3.8h-1.9v2h1.9v6c0 1.7 1 2.7 2.7 2.7h4.1v-2h-3.7c-.7 0-1.1-.4-1.1-1.1V6.8h4.8zM41.1 4.6c-1.6 0-2.9.8-3.5 2.1h-.1c-.6-1.2-1.8-2.1-3.4-2.1-1.4 0-2.5.8-3.1 1.8h-.1V4.8H29v10.6h2V10c0-2 1-3.5 2.6-3.5 1.5 0 2.4 1 2.4 2.6v6.3h2V9.8c0-2.4 1.4-3.3 2.6-3.3 1.5 0 2.4 1 2.4 2.6v6.3h2V8.9c.1-2.5-1.4-4.3-3.9-4.3M47.8 12.7c0 1.7 1 2.7 2.8 2.7h2v-2h-1.7c-.7 0-1.1-.4-1.1-1.1V0h-2zM28.9 19.7c-.9-1.1-2.2-1.8-3.9-1.8-3.1 0-5.4 2.3-5.4 5.6s2.3 5.6 5.4 5.6c1.8 0 3-.8 3.8-1.9h.1v1.6h2V18.2h-2zm-3.6 7.4c-2.2 0-3.6-1.6-3.6-3.6s1.4-3.6 3.6-3.6 3.6 1.6 3.6 3.6c0 1.9-1.4 3.6-3.6 3.6M44.2 22c-.5-2.4-2.6-4.1-5.4-4.1a5.4 5.4 0 0 0-5.6 5.6c0 3.1 2.2 5.6 5.6 5.6 2.8 0 4.9-1.8 5.4-4.2h-2.1a3.4 3.4 0 0 1-3.3 2.3c-2.2 0-3.6-1.6-3.6-3.6s1.4-3.6 3.6-3.6c1.6 0 2.8 1 3.3 2.2h2.1zM55.1 19.7c-.9-1.1-2.2-1.8-3.9-1.8-3.1 0-5.4 2.3-5.4 5.6s2.3 5.6 5.4 5.6c1.8 0 3-.8 3.8-1.9h.1v1.6h2V18.2h-2zm-3.6 7.4c-2.2 0-3.6-1.6-3.6-3.6s1.4-3.6 3.6-3.6 3.6 1.6 3.6 3.6c0 1.9-1.5 3.6-3.6 3.6M68.7 19.8c-.9-1.1-2.2-1.9-3.9-1.9-3.1 0-5.4 2.3-5.4 5.6s2.2 5.6 5.4 5.6c1.7 0 3-.8 3.8-1.8h.1v1.5h2V13.4h-2zm-3.6 7.3c-2.2 0-3.6-1.6-3.6-3.6s1.4-3.6 3.6-3.6 3.6 1.6 3.6 3.6c-.1 2-1.5 3.6-3.6 3.6M78.3 17.9c-3.3 0-5.5 2.5-5.5 5.6 0 3 2.1 5.6 5.5 5.6 2.5 0 4.5-1.3 5.2-3.6h-2.1c-.5 1-1.6 1.6-3 1.6-1.9 0-3.3-1.3-3.4-2.9h8.8c.2-3.6-2-6.3-5.5-6.3m0 1.9c1.7 0 3 1 3.3 2.6h-6.5c.3-1.5 1.5-2.6 3.2-2.6M98.2 17.9c-1.6 0-2.9.8-3.6 2h-.1c-.6-1.2-1.8-2-3.4-2-1.4 0-2.5.7-3.1 1.8v-1.5h-1.9v10.6h2v-5.4c0-2 1-3.4 2.6-3.5 1.5 0 2.4 1 2.4 2.6v6.3h2v-5.6c0-2.4 1.4-3.3 2.6-3.3 1.5 0 2.4 1 2.4 2.6v6.3h2v-6.5c.1-2.6-1.4-4.4-3.9-4.4M109.4 27l-3.6-8.9h-2.2l4.8 11.6c-.3.9-.7 1.2-1.7 1.2h-2.5v2h2.5c1.8 0 2.8-.8 3.5-2.6l4.7-12.2h-2.1z"/>
+            </svg>
+            <span class="visually-hidden">HTML Academy</span>
+          </a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
