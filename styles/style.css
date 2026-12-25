@@ -150,7 +150,7 @@ body {
   outline-offset: -3px;
 }
 
-/* Шапка и навигация */
+/*Шапка*/
 
 .page-wrapper {
   display: -webkit-box;
@@ -350,13 +350,13 @@ body {
 
 .navigation__user-link--search {
   padding: 25px 15px;
-  background-image: url("../images/icons/search.svg");
+  background-image: url("../images/svg-index/search.svg");
 }
 
 .navigation__user-link--favorites {
   position: relative;
   padding: 25px 15px;
-  background-image: url("../images/icons/heart.svg");
+  background-image: url("../images/svg-index/heart12.svg");
 }
 
 .navigation__user-link-count {
@@ -418,8 +418,8 @@ body {
   text-align: center;
   background-color: #82a0d3;
   background-image:
-    url("../images/hero-devider.svg"),
-    url("../images/hero-background.jpg");
+    url("../images/svg-index/vector.svg"),
+    url("../images/jpg-index/index-background1.jpg");
   background-repeat: no-repeat;
   background-size:
     100% auto,
@@ -638,15 +638,15 @@ body {
 }
 
 .services__subtitle--housing::before {
-  background-image: url("../images/icons/house.svg");
+  background-image: url("../images/svg-index/home.svg");
 }
 
 .services__subtitle--food::before {
-  background-image: url("../images/icons/food.svg");
+  background-image: url("../images/svg-index/burger.svg");
 }
 
 .services__subtitle--gift::before {
-  background-image: url("../images/icons/gift.svg");
+  background-image: url("../images/svg-index/surprise.svg");
 }
 
 .services__description {
@@ -697,7 +697,7 @@ body {
 .newsletter--accent {
   color: #ffffff;
   background-color: #323b40;
-  background-image: url("../images/subscribe-background.jpg");
+  background-image: url("../images/jpg-index/index-background2.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center center;
@@ -979,7 +979,7 @@ body {
   padding: 35px 70px 70px;
   color: #ffffff;
   background-color: #323b40;
-  background-image: url("../images/filter-background.jpg");
+  background-image: url("../images/jpg-catalog/background.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center center;
@@ -1028,7 +1028,7 @@ body {
   content: "";
   width: 8px;
   height: 11px;
-  background-image: url("../images/icons/chevron-right.svg");
+  background-image: url("../images/svg-index/chevron-right.svg");
   background-repeat: no-repeat;
   background-position: center;
   background-size: 8px 11px;
@@ -1038,7 +1038,7 @@ body {
   display: block;
   width: 13px;
   height: 13px;
-  background-image: url("../images/icons/home-page.svg");
+  background-image: url("../images/svg-index/home-page.svg");
   background-repeat: no-repeat;
   background-position: center;
   background-size: 12px 12px;
@@ -1169,7 +1169,7 @@ body {
 }
 
 .catalog-filter__input--checkbox:checked {
-  background-image: url("../images/icons/checkbox.svg");
+  background-image: url("../images/svg-index/checkbox.svg");
   background-repeat: no-repeat;
   background-position: center;
   background-size: 13px 10px;
@@ -1453,7 +1453,7 @@ body {
   font-size: inherit;
   color: #333333;
   background-color: transparent;
-  background-image: url("../images/icons/chevron-down.svg");
+  background-image: url("../images/svg-index/chevron-down.svg");
   background-repeat: no-repeat;
   background-position: right 20px center;
   background-size: 12px 8px;
@@ -1518,15 +1518,15 @@ body {
 }
 
 .view__button--tile {
-  background-image: url("../images/icons/view-tile.svg");
+  background-image: url("../images/svg-index/view-tile.svg");
 }
 
 .view__button--card {
-  background-image: url("../images/icons/view-card.svg");
+  background-image: url("../images/svg-index/view-card.svg");
 }
 
 .view__button--list {
-  background-image: url("../images/icons/view-list.svg");
+  background-image: url("../images/svg-index/view-list.svg");
 }
 
 .view__button:hover {
@@ -1658,7 +1658,7 @@ body {
   content: "";
   height: 17px;
   width: 18px;
-  background-image: url("../images/icons/star.svg");
+  background-image: url("../images/svg-index/star.svg");
   background-repeat: no-repeat;
   background-size: 18px 17px;
   background-position: 0 center;
@@ -1668,27 +1668,27 @@ body {
   width: 42px;
   background-position-x: 0, 24px;
   background-image:
-    url("../images/icons/star.svg"),
-    url("../images/icons/star.svg");
+    url("../images/svg-index/star.svg"),
+    url("../images/svg-index/star.svg");
 }
 
 .catalog-results__stars--3::before {
   width: 66px;
   background-position-x: 0, 24px, 48px;
   background-image:
-    url("../images/icons/star.svg"),
-    url("../images/icons/star.svg"),
-    url("../images/icons/star.svg");
+    url("../images/svg-index/star.svg"),
+    url("../images/svg-index/star.svg"),
+    url("../images/svg-index/star.svg");
 }
 
 .catalog-results__stars--4::before {
   width: 90px;
   background-position-x: 0, 24px, 48px, 72px;
   background-image:
-    url("../images/icons/star.svg"),
-    url("../images/icons/star.svg"),
-    url("../images/icons/star.svg"),
-    url("../images/icons/star.svg");
+    url("../images/svg-index/star.svg"),
+    url("../images/svg-index/star.svg"),
+    url("../images/svg-index/star.svg"),
+    url("../images/svg-index/star.svg");
 }
 
 .catalog-results__rating {
@@ -1853,7 +1853,7 @@ body {
   content: "";
   width: 15px;
   height: 15px;
-  background-image: url("../images/icons/cross.svg");
+  background-image: url("../images/svg-index/cross.svg");
   background-repeat: no-repeat;
   background-position: center;
   background-size: contain;
@@ -2106,7 +2106,7 @@ body {
   border: none;
   border-radius: 2px;
   background-color: transparent;
-  background-image: url("../images/icons/calendar.svg");
+  background-image: url("../images/svg-index/calendar.svg");
   background-repeat: no-repeat;
   background-position: center;
   background-size: contain;
@@ -2174,11 +2174,11 @@ body {
 }
 
 .modal__counter-button--minus {
-  background-image: url("../images/icons/minus.svg");
+  background-image: url("../images/svg-index/minus.svg");
 }
 
 .modal__counter-button--plus {
-  background-image: url("../images/icons/plus.svg");
+  background-image: url("../images/svg-index/plus.svg");
 }
 
 .modal__counter-button:hover,
@@ -2235,7 +2235,7 @@ body {
   border: none;
   border-radius: 50%;
   background-color: transparent;
-  background-image: url("../images/icons/tooltip.svg");
+  background-image: url("../images/svg-index/tooltip.svg");
   background-repeat: no-repeat;
   background-position: center;
   background-size: contain;
