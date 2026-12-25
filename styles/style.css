@@ -421,12 +421,8 @@ body {
     url("../images/svg-index/vector.svg"),
     url("../images/jpg-index/index-background1.jpg");
   background-repeat: no-repeat;
-  background-size:
-    100% auto,
-    cover;
-  background-position:
-    center bottom,
-    center top;
+  background-size: 100% 57px, cover;
+  background-position: center bottom -1px, center top;
 }
 
 .hero__image {
