@@ -1176,14 +1176,12 @@ body {
 }
 
 .catalog-filter__input--checkbox:hover,
-.catalog-filter__input--radio:hover,
-.catalog-filter__input--checkbox:focus,
-.catalog-filter__input--radio:focus {
+.catalog-filter__input--radio:hover {
   opacity: 0.6;
 }
 
-.catalog-filter__input--checkbox:focus-visible,
-.catalog-filter__input--radio:focus-visible {
+.catalog-filter__input--checkbox:focus,
+.catalog-filter__input--radio:focus {
   outline: 3px solid #83b3d3;
   outline-offset: 0;
   opacity: 1;
