@@ -1194,6 +1194,18 @@ body {
   opacity: 0.3;
 }
 
+.catalog-filter__input--checkbox:disabled,
+.catalog-filter__input--radio:disabled {
+  opacity: 0.3;
+  cursor: default;
+  pointer-events: none;
+}
+
+.catalog-filter__input--checkbox:disabled+span,
+.catalog-filter__input--radio:disabled+span {
+opacity: 0.3;
+}
+
 .catalog-filter__price {
   display: -webkit-box;
   display: -ms-flexbox;
